@@ -1,0 +1,11 @@
+{
+  "name": "Remix: Feria Zongolica 2026",
+  "description": "Plataforma oficial para la gestión y difusión de la Feria de Zongolica 2026. Permite a los ciudadanos consultar el calendario de eventos en tiempo real y a los administradores gestionar la cartelera de forma segura.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Firebase Authentication",
+    "Cloud Firestore",
+    "Tailwind CSS",
+    "Framer Motion"
+  ]
+}
